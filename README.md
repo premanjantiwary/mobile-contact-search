@@ -4,7 +4,7 @@ A menu-driven C console application that stores up to 50 contacts (name and mobi
 
 **Institution:** Uttaranchal Institute of Technology, Uttaranchal University, Dehradun  
 **Subject:** Data Structures and Algorithms with C (TCS 200)  
-**Submitted by:** Premanjan Tiwary (45), Pyush Kumar (44), Nitin Thapa (41), Paridhi Mishra (42), Payal Bajwa (43)  
+**Submitted by:** Premanjan Tiwary (Roll No. 45)  
 **Faculty Coordinator:** Jitender Kumar Gupta
 
 ## Features
